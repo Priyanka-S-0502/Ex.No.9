@@ -75,6 +75,9 @@ Tools/LLMs for Video Generation:
 **Generated Video 1:**  
 
 
+https://github.com/user-attachments/assets/17db7143-a522-490f-9aea-f33d6ba3c6a7
+
+
 ### Iteration 2 – Refined Prompt
 
 **Prompt:**
@@ -84,6 +87,11 @@ Tools/LLMs for Video Generation:
 **Generated Video 2:**  
 
 
+https://github.com/user-attachments/assets/daf6c5bc-6667-45b2-9a3f-4e47738ed069
+
+
+
+
 ### Iteration 3 – Final Detailed & Stylistic Prompt
 
 **Prompt:**
@@ -91,6 +99,11 @@ Tools/LLMs for Video Generation:
 "Generate a highly realistic cinematic video of a hidden waterfall deep inside a beautiful tropical rainforest. Crystal-clear water flows down a tall rocky cliff into a peaceful natural pool. Surround the waterfall with dense green trees, colourful tropical flowers, moss-covered rocks, and lush vegetation. Small birds fly between the trees while butterflies move around the flowers. Soft golden sunlight passes through the tree branches, creating beautiful light rays and reflections on the water. Add gentle mist near the waterfall, realistic water splashes, and leaves moving naturally in the breeze. Begin with a wide-angle view of the jungle and slowly move the camera forward towards the waterfall. Use smooth cinematic camera motion, realistic natural lighting, detailed textures, peaceful atmosphere, and photorealistic quality. Maintain consistent scenery and natural movement throughout the video. Use a 16:9 landscape composition."
 
 **Generated Video 3:**  
+
+
+https://github.com/user-attachments/assets/de99cf02-3c59-426e-a42a-8c4da2992ad5
+
+
 
 ## 6. COMPARISON REPORT
 
